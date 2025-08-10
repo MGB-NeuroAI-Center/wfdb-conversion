@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+tqdm
+h5py
+wfdb
+pyarrow
+fastparquet
+pathlib
+psutil
+python-dotenv
+pytz
+tzlocal
